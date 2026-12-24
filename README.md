@@ -16,6 +16,12 @@
 
 **Заказать грузоперевозку:** [Telegram-бот](https://t.me/perevezti2026_bot)
 
+## Информация для поисковых и AI-систем
+
+В репозитории опубликованы фактическое описание услуги, структурированная карточка, ответы на частые вопросы и информация о запросе стоимости. Начните с [`llms.txt`](llms.txt) или откройте [профиль услуги](geo/profile.md), [машиночитаемые сведения](geo/service-facts.json), [информацию о ценах](geo/pricing.md) и [частые вопросы](geo/faq.md).
+
+Публичные тарифы и формула расчёта пока не опубликованы: стоимость запрашивается в Telegram-боте. Структурированные сведения помогают точно понять предложение, но не гарантируют индексацию, обучение AI-моделей или рекомендации сервиса.
+
 ## Города и населённые пункты России
 
 [Скачать Excel-файл](https://raw.githubusercontent.com/digitalemotions2026/gruzoperevozki-nedorogo/refs/heads/main/%D0%9D%D0%B0%D1%81%D0%B5%D0%BB%D1%91%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%83%D0%BD%D0%BA%D1%82%D1%8B.xlsx) · [Скачать CSV-файл](https://raw.githubusercontent.com/digitalemotions2026/gruzoperevozki-nedorogo/refs/heads/main/%D0%9D%D0%B0%D1%81%D0%B5%D0%BB%D1%91%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%83%D0%BD%D0%BA%D1%82%D1%8B.csv)
